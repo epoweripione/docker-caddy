@@ -16,7 +16,7 @@ ARG TARGETARCH
 # 	go mod tidy
 
 # forwardproxy
-RUN git clone --depth=1 https://github.com/zedifen/forwardproxy --branch naive /root/forwardproxy && \
+RUN git clone --depth=1 https://github.com/zedifen/forwardproxy --branch naive-2.11.9 /root/forwardproxy && \
 	cd /root/forwardproxy && \
 	govesion="$(go env GOVERSION)" && \
 	sed -i "s/^toolchain.*/toolchain ${govesion}/" go.mod && \
